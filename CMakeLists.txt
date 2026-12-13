@@ -16,3 +16,4 @@ project ("Test1" VERSION 1.0
 # Include sub-projects.
 add_subdirectory ("1")
 add_subdirectory ("2")
+add_subdirectory ("3")
